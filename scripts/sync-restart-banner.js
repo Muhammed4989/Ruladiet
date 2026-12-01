@@ -1,50 +1,59 @@
-// Keep the Restart invitation on every public site page after page generators run.
+// Keep the fixed voting invitation in public page exports after regeneration.
 const fs = require('node:fs');
 const path = require('node:path');
 const {allFooterFiles} = require('./sync-footer');
 
 const root = path.resolve(__dirname, '..');
-const start = '<!-- restart-banner:start -->';
-const end = '<!-- restart-banner:end -->';
-const stylesheet = '<link rel="stylesheet" href="/css/restart-banner.css">';
-const script = '<script src="/js/restart-banner.js" defer></script>';
-const destination = 'https://course.ruladiet.com/restart?utm_source=ruladiet.com&amp;utm_medium=onsite_banner&amp;utm_campaign=restart_nov2026&amp;utm_content=persistent_ribbon';
-const banner = `${start}<aside class="restart-banner" aria-label="تحدّي Restart"><div class="restart-banner__inner"><p class="restart-banner__message"><strong>تحدّي Restart</strong><span>6 أسابيع تبدأ في 23 نوفمبر</span></p><time class="restart-banner__countdown" datetime="2026-11-23"><span class="restart-banner__countdown-label">باقي للبداية</span><span class="restart-banner__countdown-part"><b data-restart-days>--</b><small>يوم</small></span><span class="restart-banner__countdown-part"><b data-restart-hours>--</b><small>ساعة</small></span><span class="restart-banner__countdown-part"><b data-restart-minutes>--</b><small>دقيقة</small></span><span class="restart-banner__countdown-part"><b data-restart-seconds>--</b><small>ثانية</small></span></time><a class="restart-banner__link" href="${destination}">تفاصيل التحدّي والتسجيل <span aria-hidden="true">←</span></a></div></aside>${end}`;
+const start = '<!-- site-ribbon:start -->';
+const end = '<!-- site-ribbon:end -->';
+const stylesheet = '<link rel="stylesheet" href="/css/site-ribbon.css">';
+const banner = `${start}<aside class="site-ribbon" aria-label="التصويت في فعالية رحلة المرأة والصحة"><a class="site-ribbon__link" href="/event"><span class="site-ribbon__message">للمشاركة في التصويت</span> <span class="site-ribbon__button">انقري هنا <span aria-hidden="true">←</span></span></a></aside>${end}`;
+const exclusions = ['404.html', 'شكر-للشراء.html', 'course/شراء-المسار-الصحي.html', 'event.html'];
 
 function update(html) {
   if (!/<body\b[^>]*>/i.test(html) || !/<\/head>/i.test(html)) throw new Error('Missing document structure');
-  let result = html;
-  if (result.includes(start) || result.includes(end)) {
-    if (!result.includes(start) || !result.includes(end)) throw new Error('Incomplete Restart banner marker');
-    result = result.replace(/<!-- restart-banner:start -->[\s\S]*?<!-- restart-banner:end -->/, banner);
+
+  // Older exports can still carry the previous ribbon and countdown script.
+  let result = html
+    .replaceAll('<!-- restart-banner:start -->', start)
+    .replaceAll('<!-- restart-banner:end -->', end)
+    .replaceAll('<link rel="stylesheet" href="/css/restart-banner.css">', stylesheet)
+    .replaceAll('<script src="/js/restart-banner.js" defer></script>', '');
+
+  const starts = result.split(start).length - 1;
+  const ends = result.split(end).length - 1;
+  if (starts !== ends || starts > 1 || (starts && result.indexOf(end) < result.indexOf(start))) {
+    throw new Error('Incomplete or duplicate site ribbon');
+  }
+  if (starts) {
+    result = result.slice(0, result.indexOf(start)) + banner + result.slice(result.indexOf(end) + end.length);
   } else {
     result = result.replace(/<body\b[^>]*>/i, match => match + banner);
   }
   if (!result.includes(stylesheet)) result = result.replace(/<\/head>/i, stylesheet + '</head>');
-  if (!result.includes(script)) result = result.replace(/<\/body>/i, script + '</body>');
   return result;
 }
 
 function eligibleFiles() {
-  return allFooterFiles().filter(file => !['404.html', 'شكر-للشراء.html', 'course/شراء-المسار-الصحي.html'].includes(file));
+  return allFooterFiles().filter(file => !exclusions.includes(file));
 }
 
 function run(check = false) {
+  const files = eligibleFiles();
   const changed = [];
-  for (const file of eligibleFiles()) {
+  for (const file of files) {
     const full = path.join(root, file);
     const before = fs.readFileSync(full, 'utf8');
-    let after = update(before);
-    if (before.includes('\r\n')) after = after.replace(/\r?\n/g, '\r\n');
+    const after = update(before);
     if (before !== after) {
       changed.push(file);
       if (!check) fs.writeFileSync(full, after, 'utf8');
     }
   }
-  console.log(`${check ? 'Out of sync' : 'Updated'}: ${changed.length} of ${eligibleFiles().length} site pages`);
+  console.log(`${check ? 'Out of sync' : 'Updated'}: ${changed.length} of ${files.length} site pages`);
   if (check && changed.length) process.exitCode = 1;
   return changed;
 }
 
 if (require.main === module) run(process.argv.includes('--check'));
-module.exports = {update, eligibleFiles, run};
+module.exports = {update, eligibleFiles, exclusions, run};
