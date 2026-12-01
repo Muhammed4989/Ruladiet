@@ -1,22 +1,24 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const {eligibleFiles, update} = require('./sync-restart-banner');
+const {eligibleFiles, exclusions, update} = require('./sync-restart-banner');
 
 const root = path.resolve(__dirname, '..');
 const files = eligibleFiles();
 assert(files.length > 100, 'Expected site-wide coverage');
 for (const file of files) {
   const html = fs.readFileSync(path.join(root, file), 'utf8');
-  assert.equal((html.match(/<!-- restart-banner:start -->/g) || []).length, 1, `${file}: banner count`);
-  assert.equal((html.match(/href="\/css\/restart-banner\.css"/g) || []).length, 1, `${file}: stylesheet count`);
-  assert.equal((html.match(/src="\/js\/restart-banner\.js"/g) || []).length, 1, `${file}: countdown script count`);
-  assert.equal((html.match(/class="restart-banner__countdown"/g) || []).length, 1, `${file}: countdown count`);
-  assert.equal((html.match(/utm_medium=onsite_banner/g) || []).length, 1, `${file}: source link count`);
-  assert.equal(update(html), html, `${file}: banner out of sync`);
+  assert.equal((html.match(/<!-- site-ribbon:start -->/g) || []).length, 1, `${file}: ribbon count`);
+  assert.equal((html.match(/href="\/css\/site-ribbon\.css"/g) || []).length, 1, `${file}: stylesheet count`);
+  const ribbon = html.match(/<!-- site-ribbon:start -->([\s\S]*?)<!-- site-ribbon:end -->/)[1];
+  assert.equal((ribbon.match(/<a\b/g) || []).length, 1, `${file}: link count`);
+  assert(ribbon.includes('href="/event"'), `${file}: voting destination`);
+  assert(ribbon.includes('للمشاركة في التصويت') && ribbon.includes('انقري هنا'), `${file}: invitation text`);
+  assert(!html.includes('restart-banner') && !html.includes('utm_content=persistent_ribbon'), `${file}: old ribbon`);
+  assert.equal(update(html), html, `${file}: ribbon out of sync`);
 }
-for (const file of ['404.html', 'شكر-للشراء.html', 'course/شراء-المسار-الصحي.html']) {
+for (const file of exclusions) {
   const html = fs.readFileSync(path.join(root, file), 'utf8');
-  assert(!html.includes('restart-banner:start'), `${file}: should not show a sales banner`);
+  assert(!html.includes('site-ribbon') && !html.includes('restart-banner'), `${file}: should not show the ribbon`);
 }
-console.log(`Restart banner verified on ${files.length} pages`);
+console.log(`Voting ribbon verified on ${files.length} pages`);
