@@ -5,8 +5,7 @@
     "build:redirects": "node scripts/build-redirects.js",
     "check:site": "node scripts/check-site.js",
     "sync:footer": "node scripts/sync-footer.js",
-    "sync:restart-banner": "node scripts/sync-restart-banner.js",
-    "check:restart-banner": "node scripts/check-restart-banner.js"
+    "check:retired-event": "node scripts/retire-event.js --check"
   },
   "dependencies": {
     "html-minifier": "^4.0.0",

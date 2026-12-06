@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const {syncFooter} = require('./scripts/sync-footer');
+const emotionalWaitlist = require('./content/emotional-waitlist.json');
 
 const COURSES_DIR = path.join(__dirname, 'course');
 
@@ -111,8 +112,7 @@ const courses = [
     metaDuration: '6 أسابيع',
     metaLevel: 'جميع المستويات',
     metaInstructor: 'رولا علوش',
-    price: '$200.00',
-    priceOld: '$249.00',
+    price: '$' + emotionalWaitlist.priceUsd.toFixed(2),
     priceLabel: 'دورة مدفوعة',
     whatsappText: 'الاستفسار عن كورس الشهية الانفعالية',
     heroDuration: '6 أسابيع',
@@ -424,7 +424,6 @@ img{max-width:100%;height:auto;display:block}
       <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
         <ul class="nav-list">
           <li><a href="/" class="nav-link">الرئيسية</a></li>
-          <li><a href="/event" class="nav-link" aria-label="الفعالية – رحلة المرأة والصحة">الفعالية</a></li>
           <li><a href="/الدورات" class="nav-link active">دوراتنا</a></li>
           <li><a href="/الفريق" class="nav-link">من نحن</a></li>
           <li><a href="/احجز-موعد" class="nav-link">احجز موعد</a></li>

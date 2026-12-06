@@ -78,7 +78,7 @@ node scripts/optimize-images.js    # reapply responsive logo and card images
 node scripts/enhance-brand-navigation.js # restore clear, linked logos and same-window free-course registration
 node scripts/sync-course-enrollments.js # align course card counts with the detail pages
 node scripts/check-site.js         # links, sitemap, scripts and JSON-LD checks
-node scripts/sync-restart-banner.js # restore the site-wide voting invitation to /event
+node scripts/retire-event.js --check # check regenerated pages for the retired voting invitation
 node scripts/inject-gtm.js         # Google Tag Manager GTM-5R2Z54KG on every page (idempotent)
 ```
 
@@ -140,8 +140,9 @@ check afterwards; its known null-byte warning is not a new regression.
   obtain a confirmed number before adding or changing that enrollment claim.
   The owner confirmed المسار الصحي has "400 وأكثر" on 2026-09-09; preserve
   that lower-bound wording rather than presenting 400 as an exact count.
-- The owner confirmed on 2026-09-10 that the emotional-eating live program has
-  a paid waiting list: USD 247, with sessions starting later. Maintain its price,
+- The emotional-eating live program has a paid waiting list, with sessions starting
+  later. The owner updated the fee on 2026-12-06. Maintain its price in
+  `content/emotional-waitlist.json` and synchronize the displayed fee,
   waiting-list copy and Offer schema with `node scripts/update-emotional-waitlist.js`
   after regenerating pages. Do not describe payment as immediate course access.
 - PCOS course 636274 was checked in Systeme.io on 2026-09-10: 33 lessons in
@@ -151,9 +152,7 @@ check afterwards; its known null-byte warning is not a new regression.
   duration claims or unverified extras/certificates.
 - Site-wide edits go through a **script committed to the repo**, so they can be re-run
   after a rebuild. Do not hand-edit 30 files.
-- The fixed bottom ribbon links directly to the activity at `/event`. Re-run
-  `scripts/sync-restart-banner.js` after a page generator, then
-  `scripts/check-restart-banner.js`. The activity itself has no ribbon.
+- For old exports containing the retired voting invitation, run `node scripts/retire-event.js`.
 - Verify JSON-LD still parses after touching any `<script type="application/ld+json">`
   block. There are 56 of them across the site.
 - Do not add `localStorage`/`sessionStorage` — nothing here needs it.
