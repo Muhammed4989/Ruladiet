@@ -1,0 +1,51 @@
+/* Existing green and gold palette, including the original purchase box. */
+.course-action { margin:22px auto 0; }
+.course-action .btn-accent {
+  display:inline-flex; min-height:50px; padding:12px 30px; border-radius:10px;
+  align-items:center; justify-content:center; background:#c8a97e; color:#142e26;
+  font:inherit; font-weight:800; text-decoration:none; line-height:1.6;
+}
+.course-action .btn-accent:hover, .sidebar-cta .btn-accent:hover { background:#dfc49d; color:#142e26; }
+.sidebar-cta .btn-accent { color:#142e26; font-weight:800; }
+.wait-terms { margin:10px auto 0; font-size:.95rem; color:#fff; }
+.access-help { max-width:540px; margin:10px auto 0; color:#224b38; text-align:center; }
+.access-help summary {
+  display:list-item; margin:auto; width:fit-content; max-width:100%; cursor:pointer;
+  padding:10px 4px; min-height:44px; font-size:.96rem; font-weight:700; text-decoration:underline;
+  text-underline-offset:4px;
+}
+.page-hero:has(.course-action) .access-help { color:#fff; }
+.access-help p { text-align:start; font-size:1rem; line-height:1.8; padding:4px; margin:0 auto 6px; color:inherit; }
+.access-help a, .wait-terms a { color:inherit; font-weight:700; text-decoration:underline; text-underline-offset:4px; }
+.pro-course .access-help { margin-inline:0; }
+.course-action a:focus-visible, .access-help :focus-visible, .student-login:focus-visible, .sidebar-cta a:focus-visible {
+  outline:3px solid #ae7d36; outline-offset:3px; box-shadow:0 0 0 2px white;
+}
+@media (min-width:769px) and (max-width:1120px) {
+  .header .nav:has(.student-login) .nav-link { padding-inline:7px; font-size:.88rem; }
+  .header .header-inner:has(.student-login) { gap:8px; }
+  .header:has(.student-login) .nav-list { gap:1px; }
+  .header:has(.student-login) .nav-cta { padding-inline:12px; }
+}
+@media (max-width:768px) {
+  main .page-hero:has(.course-action) { padding:36px 0 66px; }
+  .page-hero .course-action { margin-top:16px; }
+  .course-action .btn-accent { padding:12px 19px; }
+  .header .nav { max-height:calc(100dvh - 72px); overflow-y:auto; }
+  .header .nav:not(.open) { visibility:hidden; }
+  .header .nav .nav-link, .header .nav .nav-login-mobile { display:block; padding:10px 16px; min-height:44px; }
+  .header .nav .student-login { background:#e8f5ee; color:#214936; font-weight:700; }
+  .page-hero .access-help { margin-top:6px; }
+}
+
+/* Keep the professional enrolment action above the cover on small screens. */
+@media (max-width: 900px) {
+  .pro-course .pc-hero .pc-grid {grid-template-columns:1fr}
+  .pro-course .pc-grid .pc-cover {grid-row:auto}
+  .pro-course .pc-hero .pc-lead {font-size:1.03rem;line-height:1.75}
+  .pro-course .pc-hero .pc-facts {margin:16px 0 20px}
+}
+@media (max-width: 420px) {
+  .page-hero:has(.course-action) .sub{font-size:1.03rem;margin-bottom:16px}
+  .page-hero:has(.course-action) h1{line-height:1.5}
+}

@@ -5,6 +5,15 @@ const {categories,categoryPath,topicPath,postPath,postFile,trail,breadcrumb,brea
 const origin='https://ruladiet.com';
 const {introduction:archiveIntroduction}=require('./archive-introductions');
 const jsonScript=data=>'<script type="application/ld+json">'+JSON.stringify(data).replace(/</g,'\\u003c')+'</script>';
+function blogDirectory(){
+ return '<div class="blog-search" role="search" hidden><label for="article-search">ابحثي في المدونة</label>' +
+   '<div class="article-input"><input type="search" maxlength="80" id="article-search" autocomplete="off" placeholder="مثلاً، تغذية الأطفال أو تكيس المبايض" aria-controls="article-results"><button type="button" hidden>مسح</button></div>' +
+   '<p role="status" aria-live="polite" aria-atomic="true"></p></div>';
+}
+function indexLayout(listing, navigation){
+ const controls='<nav class="article-paging" aria-label="صفحات المقالات" hidden><button type="button" data-step="-1">السابق</button><span></span><button type="button" data-step="1">التالي</button></nav>';
+ return blogDirectory() + '<div class="blog-layout directory-layout">' + navigation + '<div class="blog-main" id="article-results">' + listing + controls + '</div></div>';
+}
 function buildArchives(){
  const posts=require('./blog-catalog').map(p=>{
   const html=fs.readFileSync(root+'/'+postFile(p),'utf8');
@@ -43,7 +52,7 @@ function buildArchives(){
    const guide=archiveIntroduction(category,topic);
    introduction=`<section class="archive-intro" data-archive-intro aria-label="عن ${e(page.title)}"><div class="archive-intro-copy" id="archive-intro-copy">${guide.html}</div><button class="archive-intro-toggle" type="button" aria-expanded="true" aria-controls="archive-intro-copy" hidden>قراءة المزيد</button></section>`;
   }
-  const main=`<main class="blog-archive"><section class="page-hero"><div class="container">${breadcrumb(crumbs)}<div class="blog-header"><h1>${e(page.title)}</h1>${introduction}</div></div></section><div class="blog-page"><div class="container"><div class="blog-layout"><div class="blog-main">${listing}</div>${sidebar(category,topic)}</div></div></div></main>`;
+  const main=`<main class="blog-archive"><section class="page-hero"><div class="container">${breadcrumb(crumbs)}<div class="blog-header"><h1>${e(page.title)}</h1>${introduction}</div></div></section><div class="blog-page"><div class="container">${category?`<div class="blog-layout"><div class="blog-main">${listing}</div>${sidebar(category,topic)}</div>`:indexLayout(listing,sidebar())}</div></div></main>`;
   let html=shell.replace(/<main\b[^>]*>[\s\S]*?<\/main>/,main);
   html=html.replace(/<title>[\s\S]*?<\/title>/,`<title>${e(page.title)} | رولا دايت</title>`).replace(/<link rel="canonical" href="[^"]*">/,`<link rel="canonical" href="${origin+encodeURI(page.path)}">`);
   const metas={'description':page.description,'robots':page.posts.length?'index, follow':'noindex, follow','og:title':page.title+' | رولا دايت','og:description':page.description,'og:url':origin+encodeURI(page.path)};

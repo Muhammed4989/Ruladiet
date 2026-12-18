@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const {syncFooter} = require('./scripts/sync-footer');
+const {courseActions, checkout} = require('./scripts/sync-course-actions');
 const emotionalWaitlist = require('./content/emotional-waitlist.json');
 
 const COURSES_DIR = path.join(__dirname, 'course');
@@ -237,7 +238,7 @@ function generateCourseHTML(c) {
                   </div>`
     : '';
 
-  const encodedWhatsapp = encodeURIComponent(c.whatsappText);
+  const checkoutUrl = checkout[c.file];
 
   return `<!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -420,7 +421,7 @@ img{max-width:100%;height:auto;display:block}
 <header class="header">
   <div class="container">
     <div class="header-inner">
-      <button type="button" class="btn btn-primary nav-cta" onclick="window.location.href='https://wa.me/905300222468?text=${encodedWhatsapp}'">اشترِ الآن</button>
+      <a href="${checkoutUrl}" class="btn btn-primary nav-cta">اشترِ الآن</a>
       <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
         <ul class="nav-list">
           <li><a href="/" class="nav-link">الرئيسية</a></li>
@@ -518,7 +519,7 @@ ${infoCardsHTML}
         <div class="sidebar-card">
           ${priceDisplay}
           <div class="sidebar-cta">
-            <a href="https://wa.me/905300222468?text=${encodedWhatsapp}" class="btn-accent" target="_blank" rel="noopener">اشترِ الآن - ${c.price}</a>
+            <a href="${checkoutUrl}" class="btn-accent" target="_blank" rel="noopener">اشترِ الآن - ${c.price}</a>
             <a href="/الدورات" class="btn-outline-dark">جميع الدورات</a>
           </div>
           <div class="sidebar-divider"></div>
@@ -631,7 +632,7 @@ ${includesHTML}
 courses.forEach(c => {
   const html = generateCourseHTML(c);
   const filePath = path.join(COURSES_DIR, c.file);
-  fs.writeFileSync(filePath, syncFooter(html), 'utf8');
+  fs.writeFileSync(filePath, courseActions(syncFooter(html), c.file), 'utf8');
   console.log(`✅ Generated: ${c.file}`);
 });
 
