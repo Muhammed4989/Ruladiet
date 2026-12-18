@@ -61,6 +61,7 @@ html = html.replace(new RegExp(`<a href="${checkout}"[^>]*>[^<]*<\\/a>`, 'g'), l
 const note = '<p class="paid-waitlist-explainer" style="font-size:.9rem;line-height:1.8;margin:0 0 16px;color:#4a6b5a">الدفع يضيفك إلى قائمة انتظار البرنامج القادم، ولا يعني بدء الجلسات فوراً. <a href="https://wa.me/905300222468" style="text-decoration:underline">استفسري عن الموعد قبل التسجيل</a>.</p>';
 if (html.includes('class="paid-waitlist-explainer"')) html = html.replace(/<p class="paid-waitlist-explainer"[^>]*>[\s\S]*?<\/p>/, note);
 else html = html.replace('<div class="sidebar-cta">', '<div class="sidebar-cta">' + note);
+html = require('./sync-course-actions').courseActions(html, 'الأكل-العاطفي.html');
 updates.push({file, original, html});
 
 for (const item of updates) {

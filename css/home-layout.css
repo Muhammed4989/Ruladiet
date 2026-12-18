@@ -101,3 +101,12 @@
     max-width: 100%;
   }
 }
+
+.hero .hero-whatsapp { display:inline-flex; align-items:center; min-height:44px; margin-top:4px; color:#fff; text-decoration:underline; text-underline-offset:5px; font-size:1rem; }
+.hero .hero-whatsapp:hover { color:#f3dcb1; }
+.hero .hero-actions a:focus-visible, .hero .hero-whatsapp:focus-visible { outline:3px solid #f3dcb1; outline-offset:4px; }
+@media (max-width:768px) {
+  .hero { padding-block:32px 66px; }
+  .hero .hero-text { margin-bottom:20px; }
+  .hero .hero-stats { margin-top:14px; padding-top:16px; }
+}
