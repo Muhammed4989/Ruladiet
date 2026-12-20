@@ -1786,5 +1786,22 @@
     "secondVisual": "images/blog/visual-healthy-food-day-children-questions.svg",
     "prompt": "Photorealistic 16:9 classroom scene with four fictional Middle Eastern children in modest school clothing sorting picture cards of varied foods with a teacher; inclusive, calm, no text, logos, medical or weight imagery.",
     "note": "Fictional models are not Rula, patients or identifiable real children. Two original SVGs convey article-specific steps."
+  },
+  {
+    "key": "drained-weight",
+    "generated": "2026-12-20",
+    "generator": "OpenAI built-in image generation",
+    "rights": "Generated for Rula Diet editorial use. No third-party stock image copied.",
+    "sourceMaster": "2026-12-20-drained-weight-cover.png",
+    "cover": "images/blog/drained-weight-1280.webp",
+    "responsive": [
+      400,
+      800,
+      1280
+    ],
+    "visual": "images/blog/visual-drained-weight.svg",
+    "secondVisual": "images/blog/visual-drained-weight-questions.svg",
+    "prompt": "Single wide landscape 16:9 editorial watercolor illustration for an Arabic dietitian's shopping column. An adult Arab woman in an elegant sage green headscarf and a loose long-sleeved cream jacket at a warm small Istanbul grocery, seen in a natural three-quarter view, attentively reading the back label of a glass jar of chickpeas in brine held in her hand. On the counter in front of her, a second glass jar of chickpeas with noticeably more clear liquid and fewer chickpeas, and an olive green canvas shopping bag. Subtle small shelves, window, botanical accents. Make the chickpeas and clear brine easy to distinguish. Carefully drawn hands. Calm, sunny and relatable. Warm ivory paper texture, delicate gouache, sage and dark olive greens, chickpea ochre, muted blush and peach, golden light. Clean balanced close composition, woman's face and jars stay near the center of the frame so the top and bottom may be cropped. No logo, words, letters, legible numbers or branding, just abstract lines and shapes for the labels. No text overlays, no graphical frames.",
+    "note": "Original editorial watercolor of a fictional shopper. The table, chart and calculator use hypothetical prices and weights."
   }
 ]
