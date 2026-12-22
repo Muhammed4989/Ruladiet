@@ -5642,5 +5642,79 @@
     "updated": "2026-12-20",
     "workflow": "daily",
     "publicationBatch": "daily-2026-12-20"
+  },
+  {
+    "key": "washing-raw-chicken",
+    "slug": "هل-يجب-غسل-الدجاج-قبل-الطبخ",
+    "title": "هل يجب غسل الدجاج قبل الطبخ؟ خطوات آمنة من الشراء إلى التقديم",
+    "summary": "لا يُنصح بغسل الدجاج النيء. قد ينقل الرذاذ الجراثيم إلى الحوض والطعام القريب. افصلي الدجاج عن الأطعمة الجاهزة، وتأكدي بميزان حرارة من وصوله إلى 74 درجة مئوية من الداخل.",
+    "coverAlt": "امرأة في مطبخ منزلي تتحقّق بميزان حرارة الطعام من نضج صدر دجاج في صينية بالفرن",
+    "coverCaption": "افحصي الحرارة في أسمك جزء من قطعة الدجاج. المشهد توضيحي مولّد لشخصية خيالية.",
+    "visualHeading": "قبل فتح العبوة",
+    "steps": [
+      "حضّري السلطة أولاً",
+      "قسّمي التتبيلة",
+      "خصّصي لوحاً للدجاج"
+    ],
+    "secondVisual": {
+      "title": "عند تقديم الدجاج",
+      "steps": [
+        "افحصي حرارة الداخل",
+        "استخدمي طبقاً نظيفاً",
+        "برّدي البقايا سريعاً"
+      ],
+      "alt": "قياس حرارة الدجاج الداخلية ونقله إلى طبق نظيف ثم تبريد البقايا دون تأخير",
+      "caption": "خصّصي للقطع المطهوّة طبقاً وملقطاً نظيفين، وضعي البقايا في أوعية قليلة العمق."
+    },
+    "icon": "check",
+    "cta": {
+      "href": "/course/المسار-الصحي",
+      "label": "تعرّفي إلى كورس المسار الصحي",
+      "note": "إذا كنتِ تخطّطين لتغيير طريقة تنظيم وجباتكِ اليومية، يمكنكِ الاطلاع على محاور الكورس لمعرفة مدى ملاءمتها لروتينكِ."
+    },
+    "sources": [
+      {
+        "name": "مراكز مكافحة الأمراض والوقاية منها الأمريكية (CDC) — التعامل مع الدجاج من التسوّق إلى حفظ البقايا",
+        "url": "https://www.cdc.gov/food-safety/foods/chicken.html"
+      },
+      {
+        "name": "وزارة الزراعة الأمريكية (USDA) — غسل الدواجن النيئة والخل والليمون",
+        "url": "https://www.usda.gov/about-usda/news/press-releases/2019/08/20/washing-raw-poultry-our-science-your-choice"
+      },
+      {
+        "name": "إدارة الغذاء والدواء الأمريكية (FDA) — التذويب والتتبيل والتبريد وحرارة الطهي",
+        "url": "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+      },
+      {
+        "name": "FoodSafety.gov — خطوات سلامة الغذاء واستخدام ميزان الحرارة",
+        "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety"
+      },
+      {
+        "name": "FoodSafety.gov — جدول الحد الأدنى لحرارة الطهي الداخلية",
+        "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      },
+      {
+        "name": "إدارة الغذاء والدواء الأمريكية (FDA) — فصل التتبيلة وأدوات الشواء",
+        "url": "https://www.fda.gov/consumers/consumer-updates/barbecue-basics-tips-prevent-foodborne-illness"
+      },
+      {
+        "name": "وزارة الزراعة الأمريكية (USDA) — طرق تذويب الأطعمة المجمّدة بأمان",
+        "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/big-thaw-safe-defrosting-methods"
+      }
+    ],
+    "related": [
+      "تجهيز-وجبات-صحية-للأسبوع",
+      "اختيار-الخضراوات-المجمدة-للوجبات",
+      "قراءة-البطاقة-الغذائية"
+    ],
+    "keywords": [
+      "هل يجب غسل الدجاج قبل الطبخ",
+      "غسل الدجاج بالخل والليمون",
+      "درجة حرارة نضج الدجاج"
+    ],
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "workflow": "daily",
+    "publicationBatch": "daily-2026-12-22"
   }
 ]
