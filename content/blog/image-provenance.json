@@ -1820,5 +1820,22 @@
     "secondVisual": "images/blog/visual-washing-raw-chicken-questions.svg",
     "prompt": "Create a single wide landscape editorial photograph, 16:9 horizontal, for an Arabic family food column on safely cooking chicken without rinsing it. A fictional adult Middle Eastern woman wearing a neat sage hijab and a modest long-sleeved ivory blouse and a soft olive apron. In a bright, spotless apartment kitchen, she is carefully checking the doneness of an oven-baked golden chicken breast using one slim handheld digital probe thermometer. A natural three-quarter view from a slightly elevated angle, the cook's attentive face in the center-right and her right hand holding the round-ended small ivory digital handle of a SINGLE realistic straight thin stainless-steel food thermometer at left center, its tip inserted at an angle inside the thickest part of one breast. The small display faces her, with no readable text. Her left hand rests in a thick fabric oven mitt on the handle of the white oval ceramic baking dish, which is placed on a wooden trivet on a cream stone counter. Three distinct golden roast boneless chicken breasts, a sprig of thyme, caramelized lemon halves. Gentle daylight, Istanbul home, tiled backsplash, soft window light, muted olive and warm beige tones. Candid unposed realism, editorial art direction. Center the action safely within the middle 70% of frame for crops, realistic hands and utensils, no faucet or water, no raw meat, no text, no logos, no inset, no labels.",
     "note": "Fictional adult demonstrating a thermometer in a household kitchen. Two original diagrams summarise preparation and serving steps."
+  },
+  {
+    "key": "refreezing-thawed-food",
+    "generated": "2026-12-23",
+    "generator": "OpenAI built-in image generation",
+    "rights": "Original generated image for Rula Diet editorial use.",
+    "sourceMaster": "2026-12-23-refreezing-thawed-food-cover.png",
+    "cover": "images/blog/refreezing-thawed-food-1280.webp",
+    "responsive": [
+      400,
+      800,
+      1280
+    ],
+    "visual": "images/blog/visual-refreezing-thawed-food.svg",
+    "secondVisual": "images/blog/visual-refreezing-thawed-food-questions.svg",
+    "prompt": "Wide 16:9 photorealistic editorial kitchen scene with a fictional modestly dressed Middle Eastern woman checking a food container that still has ice crystals beside an open freezer drawer; portioned food containers and a thermometer, warm ivory and sage palette, no text, logos or medical imagery.",
+    "note": "Fictional adult in a household kitchen. Two original diagrams summarise the decision and prevention steps."
   }
 ]
