@@ -320,6 +320,7 @@
     "mounjaro-hair-shedding": "weight-medication",
     "drained-weight": "labels-shopping",
     "washing-raw-chicken": "meals-recipes",
-    "refreezing-thawed-food": "meals-recipes"
+    "refreezing-thawed-food": "meals-recipes",
+    "food-date-labels": "labels-shopping"
   }
 }
