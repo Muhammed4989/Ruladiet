@@ -1837,5 +1837,22 @@
     "secondVisual": "images/blog/visual-refreezing-thawed-food-questions.svg",
     "prompt": "Wide 16:9 photorealistic editorial kitchen scene with a fictional modestly dressed Middle Eastern woman checking a food container that still has ice crystals beside an open freezer drawer; portioned food containers and a thermometer, warm ivory and sage palette, no text, logos or medical imagery.",
     "note": "Fictional adult in a household kitchen. Two original diagrams summarise the decision and prevention steps."
+  },
+  {
+    "key": "food-date-labels",
+    "generated": "2026-12-24",
+    "generator": "OpenAI built-in image generation",
+    "rights": "Original generated image for Rula Diet editorial use.",
+    "sourceMaster": "2026-12-24-food-date-labels-cover.png",
+    "cover": "images/blog/food-date-labels-1280.webp",
+    "responsive": [
+      400,
+      800,
+      1280
+    ],
+    "visual": "images/blog/visual-food-date-labels.svg",
+    "secondVisual": "images/blog/visual-food-date-labels-questions.svg",
+    "prompt": "Wide 16:9 photorealistic editorial grocery scene with a fictional modestly dressed Middle Eastern woman comparing the date panel on a chilled yogurt tub with shelf-stable pasta and tea; warm ivory and sage palette, no readable text, dates, brands or logos.",
+    "note": "Fictional adult shopper in an Istanbul grocery. Two original diagrams explain date type, storage and after-opening checks."
   }
 ]
