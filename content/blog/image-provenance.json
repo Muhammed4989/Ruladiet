@@ -1854,5 +1854,22 @@
     "secondVisual": "images/blog/visual-food-date-labels-questions.svg",
     "prompt": "Wide 16:9 photorealistic editorial grocery scene with a fictional modestly dressed Middle Eastern woman comparing the date panel on a chilled yogurt tub with shelf-stable pasta and tea; warm ivory and sage palette, no readable text, dates, brands or logos.",
     "note": "Fictional adult shopper in an Istanbul grocery. Two original diagrams explain date type, storage and after-opening checks."
+  },
+  {
+    "key": "freezer-burn-safety",
+    "generated": "2026-12-25",
+    "generator": "OpenAI built-in image generation",
+    "rights": "Original generated image for Rula Diet editorial use.",
+    "sourceMaster": "2026-12-25-freezer-burn-safety-cover.png",
+    "cover": "images/blog/freezer-burn-safety-1280.webp",
+    "responsive": [
+      400,
+      800,
+      1280
+    ],
+    "visual": "images/blog/visual-freezer-burn-safety.svg",
+    "secondVisual": "images/blog/visual-freezer-burn-safety-questions.svg",
+    "prompt": "Wide 16:9 photorealistic editorial kitchen scene with a fictional modestly dressed Middle Eastern woman inspecting a frosty poorly sealed frozen-food container beside airtight dated portions in an open freezer; warm ivory, sage and muted blush palette, no readable text, logos or medical imagery.",
+    "note": "Fictional adult in a household kitchen. Two original diagrams explain assessment and prevention steps."
   }
 ]
