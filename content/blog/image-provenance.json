@@ -1871,5 +1871,22 @@
     "secondVisual": "images/blog/visual-freezer-burn-safety-questions.svg",
     "prompt": "Wide 16:9 photorealistic editorial kitchen scene with a fictional modestly dressed Middle Eastern woman inspecting a frosty poorly sealed frozen-food container beside airtight dated portions in an open freezer; warm ivory, sage and muted blush palette, no readable text, logos or medical imagery.",
     "note": "Fictional adult in a household kitchen. Two original diagrams explain assessment and prevention steps."
+  },
+  {
+    "key": "refrigerator-organization-safety",
+    "generated": "2026-12-26",
+    "generator": "OpenAI built-in image generation",
+    "rights": "Original generated image for Rula Diet editorial use.",
+    "sourceMaster": "2026-12-26-refrigerator-organization-safety-cover.png",
+    "cover": "images/blog/refrigerator-organization-safety-1280.webp",
+    "responsive": [
+      400,
+      800,
+      1280
+    ],
+    "visual": "images/blog/visual-refrigerator-organization-safety.svg",
+    "secondVisual": "images/blog/visual-refrigerator-organization-safety-questions.svg",
+    "prompt": "Wide 16:9 photorealistic editorial home-kitchen scene with a fictional modestly dressed Middle Eastern woman organizing an open refrigerator: covered ready-to-eat foods above, eggs in their carton inside, sealed raw food on the lowest shelf, vegetables in a drawer and a thermometer; warm ivory and sage palette, no readable text or logos.",
+    "note": "Fictional adult organizing a household refrigerator. Two original diagrams explain shelf order and weekly checks."
   }
 ]
