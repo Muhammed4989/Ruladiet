@@ -1888,5 +1888,22 @@
     "secondVisual": "images/blog/visual-refrigerator-organization-safety-questions.svg",
     "prompt": "Wide 16:9 photorealistic editorial home-kitchen scene with a fictional modestly dressed Middle Eastern woman organizing an open refrigerator: covered ready-to-eat foods above, eggs in their carton inside, sealed raw food on the lowest shelf, vegetables in a drawer and a thermometer; warm ivory and sage palette, no readable text or logos.",
     "note": "Fictional adult organizing a household refrigerator. Two original diagrams explain shelf order and weekly checks."
+  },
+  {
+    "key": "washing-produce-safely",
+    "generated": "2026-12-27",
+    "generator": "OpenAI built-in image generation",
+    "rights": "Original generated image for Rula Diet editorial use.",
+    "sourceMaster": "2026-12-27-washing-produce-safely-cover.png",
+    "cover": "images/blog/washing-produce-safely-1280.webp",
+    "responsive": [
+      400,
+      800,
+      1280
+    ],
+    "visual": "images/blog/visual-washing-produce-safely.svg",
+    "secondVisual": "images/blog/visual-washing-produce-safely-questions.svg",
+    "prompt": "Wide 16:9 photorealistic editorial Istanbul kitchen scene with a fictional modestly dressed Middle Eastern woman gently rinsing an apple and cucumber under running water beside a colander of produce, with an unbranded soap bottle set far away from the food; warm ivory, sage and muted blush palette, no readable text or logos.",
+    "note": "Fictional adult in a household kitchen. Two original diagrams explain washing and cross-contamination prevention steps."
   }
 ]
