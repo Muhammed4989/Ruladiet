@@ -6112,5 +6112,75 @@
     "updated": "2026-12-28",
     "workflow": "daily",
     "publicationBatch": "daily-2026-12-28"
+  },
+  {
+    "key": "tomato-storage-safety",
+    "slug": "هل-تحفظ-الطماطم-في-الثلاجة",
+    "title": "هل تُحفظ الطماطم في الثلاجة؟ دليل التخزين للكاملة والمقطعة",
+    "summary": "الطماطم الكاملة تُحفظ غالباً في مكان معتدل لتحسين النكهة، بينما تدخل الطماطم المقطعة إلى الثلاجة في عبوة مغلقة. إليكِ طريقة الفرز والغسل والتجميد وتقليل الهدر.",
+    "coverAlt": "امرأة محجبة ترتب طماطم كاملة في سلة على رخامة المطبخ وبجانبها علبة طماطم مقطعة داخل ثلاجة مفتوحة",
+    "coverCaption": "الطماطم الكاملة والمقطعة لا تُحفظان بالطريقة نفسها؛ الحالة تحدد مكان التخزين.",
+    "visualHeading": "اختاري مكان التخزين",
+    "steps": [
+      "الكاملة على الرخامة",
+      "المقطعة في علبة",
+      "استخدمي الأقدم أولاً"
+    ],
+    "secondVisual": {
+      "title": "قللي تلف الطماطم",
+      "steps": [
+        "اغسلي قبل الاستخدام",
+        "افصلي اللينة",
+        "جمّدي فائض الطبخ"
+      ],
+      "alt": "ثلاث خطوات لتقليل تلف الطماطم: غسلها قبل الاستخدام وفصل الثمار اللينة وتجميد الفائض المخصص للطبخ",
+      "caption": "الفرز والكمية المناسبة يساعدانكِ على استخدام الطماطم قبل أن تتلف."
+    },
+    "icon": "check",
+    "cta": {
+      "href": "/course/المسار-الصحي",
+      "label": "تعرّفي إلى كورس المسار الصحي",
+      "note": "إذا كنتِ تريدين روتيناً عملياً للتسوق وتقسيم الطعام وتنظيم الوجبات، يمكنكِ الاطلاع على محاور الكورس واختيار ما يناسب يومكِ."
+    },
+    "sources": [
+      {
+        "name": "وزارة الزراعة الأمريكية — بطاقة الطماطم الطازجة وحفظها",
+        "url": "https://www.fna.usda.gov/sites/default/files/resource-files/Tomatoes_Fresh.pdf"
+      },
+      {
+        "name": "جامعة كاليفورنيا ديفيس — هل تحفظ الطماطم على الرخامة أم في الثلاجة؟",
+        "url": "https://postharvest.ucdavis.edu/ask-produce-docs/should-tomatoes-be-counter-or-fridge-storage-after-purchased"
+      },
+      {
+        "name": "وزارة الزراعة الأمريكية — أبحاث تحسين نكهة الطماطم",
+        "url": "https://www.ars.usda.gov/news-events/news/research-news/2016/two-approaches-to-enhancing-tomato-flavor"
+      },
+      {
+        "name": "المعهد الوطني للغذاء والزراعة — ممارسات التعامل الآمن مع الطماطم",
+        "url": "https://www.nifa.usda.gov/sites/default/files/resource/Tomatoes-and-Other-Seed-Bearing-Vegetables-Safe-Handling-Practices-for-Consumers_0.pdf"
+      },
+      {
+        "name": "وزارة الزراعة والغابات التركية — تقليل هدر الطعام والتخزين",
+        "url": "https://ordu.tarimorman.gov.tr/BelgelerArsiv/G%C4%B1da%20ve%20Yem/GIDANI%20KORU.pdf"
+      },
+      {
+        "name": "إدارة الغذاء والدواء الأمريكية — حفظ الطعام بأمان",
+        "url": "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+      }
+    ],
+    "related": [
+      "هل-تغسل-الخضار-والفواكه-بالصابون",
+      "ترتيب-الأطعمة-في-الثلاجة-بأمان",
+      "هل-حروق-التجميد-تجعل-الطعام-غير-آمن"
+    ],
+    "keywords": [
+      "هل تحفظ الطماطم في الثلاجة",
+      "طريقة حفظ الطماطم",
+      "تخزين الطماطم المقطعة"
+    ],
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "workflow": "daily",
+    "publicationBatch": "daily-2026-12-29"
   }
 ]

@@ -1922,5 +1922,22 @@
     "secondVisual": "images/blog/visual-moldy-bread-safety-questions.svg",
     "prompt": "Wide 16:9 watercolor editorial kitchen scene with a fictional modestly dressed Middle Eastern woman placing a bagged loaf with one visible mold spot into a closed waste bag beside a bread box and freezer bags; warm cream, muted blush, sage and olive palette, no readable text, logos or medical imagery.",
     "note": "Fictional adult in a household kitchen. Two original diagrams explain safe disposal and waste-prevention steps."
+  },
+  {
+    "key": "tomato-storage-safety",
+    "generated": "2026-12-29",
+    "generator": "OpenAI built-in image generation",
+    "rights": "Original generated image for Rula Diet editorial use.",
+    "sourceMaster": "2026-12-29-tomato-storage-safety-cover.png",
+    "cover": "images/blog/tomato-storage-safety-1280.webp",
+    "responsive": [
+      400,
+      800,
+      1280
+    ],
+    "visual": "images/blog/visual-tomato-storage-safety.svg",
+    "secondVisual": "images/blog/visual-tomato-storage-safety-questions.svg",
+    "prompt": "Wide 16:9 watercolor editorial kitchen scene with a fictional modestly dressed Middle Eastern woman arranging whole tomatoes in a breathable basket while a covered container of sliced tomatoes sits inside an open refrigerator; warm cream, muted blush, sage and olive palette, no readable text, logos or medical imagery.",
+    "note": "Fictional adult in a household kitchen. Two original diagrams explain storage choices and waste prevention."
   }
 ]
