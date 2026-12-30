@@ -6182,5 +6182,71 @@
     "updated": "2026-12-29",
     "workflow": "daily",
     "publicationBatch": "daily-2026-12-29"
+  },
+  {
+    "key": "weekly-grocery-list",
+    "slug": "كيف-تكتبين-قائمة-تسوق-صحية-للأسبوع",
+    "title": "كيف تكتبين قائمة تسوق صحية للأسبوع؟ خطة عملية دون هدر",
+    "summary": "خطوات عملية لبناء قائمة تسوق أسبوعية من الوجبات الموجودة في جدولك، مع بدائل مرنة وتقليل الهدر وقراءة الملصق عند الحاجة.",
+    "coverAlt": "رسم توضيحي لقائمة تسوق أسبوعية بجانب سلة خضار وفاكهة ومكونات أساسية",
+    "coverCaption": "القائمة الجيدة تربط المشتريات بوجبات الأسبوع وتترك مساحة للبدائل والواقع المتغير.",
+    "visualHeading": "ابني القائمة في ثلاث خطوات",
+    "steps": [
+      "راجعي جدولك ومؤنك",
+      "وزعي المجموعات",
+      "حددي الاستخدام"
+    ],
+    "secondVisual": {
+      "title": "راجعيها قبل التسوق",
+      "steps": [
+        "أضيفي البدائل",
+        "قدّري الحصص",
+        "قدّمي السريع"
+      ],
+      "alt": "ثلاث خطوات لمراجعة قائمة التسوق: إضافة البدائل وتقدير الحصص وتقديم الأطعمة سريعة التلف",
+      "caption": "مراجعة قصيرة تجعل القائمة أسهل للتنفيذ وتقلل المشتريات التي لا تجدين لها استخداماً."
+    },
+    "icon": "check",
+    "cta": {
+      "href": "/احجز-موعد",
+      "label": "اطّلعي على خيارات استشارة التغذية",
+      "note": "حضّري أسئلتك عن جدولك واحتياجاتك لمناقشتها مع اختصاصية تغذية؛ هذه المقالة تثقيف عام وليست خطة علاجية فردية."
+    },
+    "sources": [
+      {
+        "name": "USDA MyPlate — ما هو الطبق الصحي؟",
+        "url": "https://www.myplate.gov/eat-healthy/what-is-myplate"
+      },
+      {
+        "name": "NHS — دليل Eatwell للتوازن الغذائي",
+        "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/"
+      },
+      {
+        "name": "FDA — فهم بطاقة الحقائق الغذائية",
+        "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+      },
+      {
+        "name": "FDA — السكر المضاف على البطاقة الغذائية",
+        "url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label"
+      },
+      {
+        "name": "USDA MyPlate — التخطيط والميزانية",
+        "url": "https://www.myplate.gov/web/eat-healthy/healthy-eating-budget"
+      }
+    ],
+    "related": [
+      "قراءة-البطاقة-الغذائية",
+      "تخفيف-السعرات-الحرارية-في-المنزل-والعمل",
+      "تجهيز-وجبات-صحية-للأسبوع"
+    ],
+    "keywords": [
+      "كيف أكتب قائمة تسوق صحية للأسبوع",
+      "قائمة مشتريات أسبوعية صحية",
+      "التخطيط للتسوق وتقليل هدر الطعام"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "workflow": "daily",
+    "publicationBatch": "daily-2026-12-30"
   }
 ]

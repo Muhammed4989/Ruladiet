@@ -1939,5 +1939,22 @@
     "secondVisual": "images/blog/visual-tomato-storage-safety-questions.svg",
     "prompt": "Wide 16:9 watercolor editorial kitchen scene with a fictional modestly dressed Middle Eastern woman arranging whole tomatoes in a breathable basket while a covered container of sliced tomatoes sits inside an open refrigerator; warm cream, muted blush, sage and olive palette, no readable text, logos or medical imagery.",
     "note": "Fictional adult in a household kitchen. Two original diagrams explain storage choices and waste prevention."
+  },
+  {
+    "key": "weekly-grocery-list",
+    "generated": "2026-12-30",
+    "generator": "Original editorial SVG illustration",
+    "rights": "Original artwork created for Rula Diet editorial use.",
+    "sourceMaster": "content/blog/weekly-grocery-list-cover.svg",
+    "cover": "images/blog/weekly-grocery-list-1280.webp",
+    "responsive": [
+      400,
+      800,
+      1280
+    ],
+    "visual": "images/blog/visual-weekly-grocery-list.svg",
+    "secondVisual": "images/blog/visual-weekly-grocery-list-questions.svg",
+    "prompt": "Warm cream, sage and peach editorial illustration of a weekly grocery list beside a reusable basket of vegetables, legumes, grains and fruit; no logos or readable packaging text.",
+    "note": "Original 16:9 household-planning illustration. Two original diagrams explain list-building and review steps."
   }
 ]
