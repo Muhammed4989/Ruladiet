@@ -1956,5 +1956,22 @@
     "secondVisual": "images/blog/visual-weekly-grocery-list-questions.svg",
     "prompt": "Warm cream, sage and peach editorial illustration of a weekly grocery list beside a reusable basket of vegetables, legumes, grains and fruit; no logos or readable packaging text.",
     "note": "Original 16:9 household-planning illustration. Two original diagrams explain list-building and review steps."
+  },
+  {
+    "key": "snacks-between-meals",
+    "generated": "2026-12-31",
+    "generator": "Original editorial SVG illustration",
+    "rights": "Original artwork created for Rula Diet editorial use.",
+    "sourceMaster": "content/blog/snacks-between-meals-cover.svg",
+    "cover": "images/blog/snacks-between-meals-1280.webp",
+    "responsive": [
+      400,
+      800,
+      1280
+    ],
+    "visual": "images/blog/visual-snacks-between-meals.svg",
+    "secondVisual": "images/blog/visual-snacks-between-meals-questions.svg",
+    "prompt": "Warm cream, sage and peach editorial illustration of a simple fruit-and-yogurt snack between meals; no logos or readable packaging text.",
+    "note": "Original 16:9 household-planning illustration. Two original diagrams explain the decision and practical snack composition."
   }
 ]

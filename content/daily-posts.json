@@ -6248,5 +6248,71 @@
     "updated": "2026-12-30",
     "workflow": "daily",
     "publicationBatch": "daily-2026-12-30"
+  },
+  {
+    "key": "snacks-between-meals",
+    "slug": "هل-الوجبات-الخفيفة-ضرورية-بين-الوجبات",
+    "title": "هل الوجبات الخفيفة ضرورية بين الوجبات؟ دليل اختيارها بوعي",
+    "summary": "متى تفيد الوجبة الخفيفة ومتى لا تحتاجينها؟ دليل عملي يربط السناك بالجوع وجدول اليوم والبدائل وقراءة الملصق دون قواعد جامدة.",
+    "coverAlt": "رسم توضيحي لوجبة خفيفة بسيطة من فاكهة ولبن ومكسرات بين وجبتين",
+    "coverCaption": "السناك خيار مرن يعتمد على الجوع والفاصل بين الوجبات وجدول اليوم.",
+    "visualHeading": "اسألي قبل السناك",
+    "steps": [
+      "هل أشعر بالجوع؟",
+      "متى الوجبة التالية؟",
+      "ما الخيار المناسب؟"
+    ],
+    "secondVisual": {
+      "title": "ابني سناكاً عملياً",
+      "steps": [
+        "اجمعي مكوّنين",
+        "حضّري كمية مريحة",
+        "راجعي يومك"
+      ],
+      "alt": "ثلاث خطوات لبناء وجبة خفيفة عملية: جمع مكوّنين واختيار كمية مريحة ومراجعة جدول اليوم",
+      "caption": "السناك المقصود يساعدك على عبور الفاصل بين الوجبات دون تحويله إلى أكل آلي."
+    },
+    "icon": "check",
+    "cta": {
+      "href": "/احجز-موعد",
+      "label": "اطّلعي على خيارات استشارة التغذية",
+      "note": "حضّري أسئلتك عن الجوع وتوقيت الوجبات لمناقشتها مع اختصاصية تغذية؛ المحتوى هنا تثقيف عام وليس خطة علاجية فردية."
+    },
+    "sources": [
+      {
+        "name": "NHS — دليل Eatwell للتوازن الغذائي",
+        "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/"
+      },
+      {
+        "name": "USDA MyPlate — ما هو الطبق الصحي؟",
+        "url": "https://www.myplate.gov/eat-healthy/what-is-myplate"
+      },
+      {
+        "name": "FDA — فهم بطاقة الحقائق الغذائية",
+        "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+      },
+      {
+        "name": "FDA — السكر المضاف على البطاقة الغذائية",
+        "url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label"
+      },
+      {
+        "name": "USDA MyPlate — التخطيط والميزانية",
+        "url": "https://www.myplate.gov/web/eat-healthy/healthy-eating-budget"
+      }
+    ],
+    "related": [
+      "كيف-تكتبين-قائمة-تسوق-صحية-للأسبوع",
+      "قراءة-البطاقة-الغذائية",
+      "فهم-الجوع-والشبع"
+    ],
+    "keywords": [
+      "هل الوجبات الخفيفة ضرورية بين الوجبات",
+      "متى أتناول سناك",
+      "أفكار وجبة خفيفة صحية"
+    ],
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "workflow": "daily",
+    "publicationBatch": "daily-2026-12-31"
   }
 ]
