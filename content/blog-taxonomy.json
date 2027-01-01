@@ -328,6 +328,7 @@
     "moldy-bread-safety": "meals-recipes",
     "tomato-storage-safety": "meals-recipes",
     "weekly-grocery-list": "labels-shopping",
-    "snacks-between-meals": "nutrition-basics"
+    "snacks-between-meals": "nutrition-basics",
+    "complete-salad-meal": "meals-recipes"
   }
 }

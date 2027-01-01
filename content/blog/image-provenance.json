@@ -1973,5 +1973,18 @@
     "secondVisual": "images/blog/visual-snacks-between-meals-questions.svg",
     "prompt": "Warm cream, sage and peach editorial illustration of a simple fruit-and-yogurt snack between meals; no logos or readable packaging text.",
     "note": "Original 16:9 household-planning illustration. Two original diagrams explain the decision and practical snack composition."
+  },
+  {
+    "key": "complete-salad-meal",
+    "generated": "2027-01-01",
+    "generator": "Original editorial SVG illustration",
+    "rights": "Original artwork created for Rula Diet editorial use.",
+    "sourceMaster": "content/blog/complete-salad-meal-cover.svg",
+    "cover": "images/blog/complete-salad-meal-1280.webp",
+    "responsive": [400, 800, 1280],
+    "visual": "images/blog/visual-complete-salad-meal.svg",
+    "secondVisual": "images/blog/visual-complete-salad-meal-questions.svg",
+    "prompt": "Warm cream, sage and peach editorial illustration of a complete salad with vegetables, legumes and grains; no logos or readable packaging text.",
+    "note": "Original 16:9 household-planning illustration. Two original diagrams explain salad composition and practical questions."
   }
 ]
