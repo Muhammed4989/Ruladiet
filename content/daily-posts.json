@@ -6314,5 +6314,37 @@
     "updated": "2026-12-31",
     "workflow": "daily",
     "publicationBatch": "daily-2026-12-31"
+  },
+  {
+    "key": "complete-salad-meal",
+    "slug": "كيف-تجعلين-السلطة-وجبة-متكاملة",
+    "title": "كيف تجعلين السلطة وجبة متكاملة؟ مكونات عملية لطبق مشبع",
+    "summary": "خطوات عملية لبناء سلطة تصلح كوجبة رئيسية: خضار متنوعة، مصدر بروتين، مكوّن نشوي، صلصة، وأفكار للتحضير الآمن في العمل.",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "workflow": "daily",
+    "coverAlt": "طبق سلطة متنوع يضم خضاراً وبقولاً وحبوباً وصلصة في رسم توضيحي دافئ",
+    "coverCaption": "رسم توضيحي أصلي؛ لا يمثل حصصاً غذائية أو توصية علاجية.",
+    "steps": ["ابدئي بالخضار والألوان", "أضيفي بروتيناً وحبوباً", "حضّري الصلصة واحفظي الوجبة بأمان"],
+    "icon": "salad",
+    "visualHeading": "خريطة بناء السلطة كوجبة",
+    "secondVisual": {
+      "title": "أسئلة عملية قبل التحضير",
+      "steps": ["ما مصدر البروتين؟", "ما المكوّن النشوي؟", "كيف سأحفظها؟"],
+      "alt": "ثلاثة أسئلة لبناء سلطة كوجبة: مصدر البروتين والمكوّن النشوي وطريقة الحفظ",
+      "caption": "تساعدك الأسئلة الثلاثة على تحويل المكونات المتاحة إلى وجبة عملية."
+    },
+    "cta": {"href": "/احجز-موعد", "label": "احجزي استشارة تغذية", "note": "حضّري أسئلتك عن تركيب الوجبات واحتياجاتك؛ هذا المحتوى تثقيف عام وليس خطة علاجية فردية."},
+    "taxonomy": {"category": "التغذية-اليومية", "topic": "الوجبات-والوصفات"},
+    "sources": [
+      {"name": "NHS — دليل Eatwell للتوازن الغذائي", "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/"},
+      {"name": "USDA MyPlate — ما هو الطبق الصحي؟", "url": "https://www.myplate.gov/eat-healthy/what-is-myplate"},
+      {"name": "FDA — فهم بطاقة الحقائق الغذائية", "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"},
+      {"name": "FDA — السكر المضاف على البطاقة الغذائية", "url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label"},
+      {"name": "USDA MyPlate — التخطيط والميزانية", "url": "https://www.myplate.gov/web/eat-healthy/healthy-eating-budget"}
+    ],
+    "related": ["كيف-تكتبين-قائمة-تسوق-صحية-للأسبوع", "قراءة-البطاقة-الغذائية", "ترتيب-الأطعمة-في-الثلاجة-بأمان"],
+    "keywords": ["كيف تجعلين السلطة وجبة متكاملة", "مكونات السلطة المشبعة", "أفكار سلطة كوجبة رئيسية"],
+    "publicationBatch": "daily-2027-01-01"
   }
 ]
