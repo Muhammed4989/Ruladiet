@@ -330,5 +330,6 @@
     "weekly-grocery-list": "labels-shopping",
     "snacks-between-meals": "nutrition-basics",
     "complete-salad-meal": "meals-recipes"
-  }
+  },
+  "restaurant-meal": "meals-recipes"
 }

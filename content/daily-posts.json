@@ -6325,26 +6325,130 @@
     "workflow": "daily",
     "coverAlt": "طبق سلطة متنوع يضم خضاراً وبقولاً وحبوباً وصلصة في رسم توضيحي دافئ",
     "coverCaption": "رسم توضيحي أصلي؛ لا يمثل حصصاً غذائية أو توصية علاجية.",
-    "steps": ["ابدئي بالخضار والألوان", "أضيفي بروتيناً وحبوباً", "حضّري الصلصة واحفظي الوجبة بأمان"],
+    "steps": [
+      "ابدئي بالخضار والألوان",
+      "أضيفي بروتيناً وحبوباً",
+      "حضّري الصلصة واحفظي الوجبة بأمان"
+    ],
     "icon": "salad",
     "visualHeading": "خريطة بناء السلطة كوجبة",
     "secondVisual": {
       "title": "أسئلة عملية قبل التحضير",
-      "steps": ["ما مصدر البروتين؟", "ما المكوّن النشوي؟", "كيف سأحفظها؟"],
+      "steps": [
+        "ما مصدر البروتين؟",
+        "ما المكوّن النشوي؟",
+        "كيف سأحفظها؟"
+      ],
       "alt": "ثلاثة أسئلة لبناء سلطة كوجبة: مصدر البروتين والمكوّن النشوي وطريقة الحفظ",
       "caption": "تساعدك الأسئلة الثلاثة على تحويل المكونات المتاحة إلى وجبة عملية."
     },
-    "cta": {"href": "/احجز-موعد", "label": "احجزي استشارة تغذية", "note": "حضّري أسئلتك عن تركيب الوجبات واحتياجاتك؛ هذا المحتوى تثقيف عام وليس خطة علاجية فردية."},
-    "taxonomy": {"category": "التغذية-اليومية", "topic": "الوجبات-والوصفات"},
+    "cta": {
+      "href": "/احجز-موعد",
+      "label": "احجزي استشارة تغذية",
+      "note": "حضّري أسئلتك عن تركيب الوجبات واحتياجاتك؛ هذا المحتوى تثقيف عام وليس خطة علاجية فردية."
+    },
+    "taxonomy": {
+      "category": "التغذية-اليومية",
+      "topic": "الوجبات-والوصفات"
+    },
     "sources": [
-      {"name": "NHS — دليل Eatwell للتوازن الغذائي", "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/"},
-      {"name": "USDA MyPlate — ما هو الطبق الصحي؟", "url": "https://www.myplate.gov/eat-healthy/what-is-myplate"},
-      {"name": "FDA — فهم بطاقة الحقائق الغذائية", "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"},
-      {"name": "FDA — السكر المضاف على البطاقة الغذائية", "url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label"},
-      {"name": "USDA MyPlate — التخطيط والميزانية", "url": "https://www.myplate.gov/web/eat-healthy/healthy-eating-budget"}
+      {
+        "name": "NHS — دليل Eatwell للتوازن الغذائي",
+        "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/"
+      },
+      {
+        "name": "USDA MyPlate — ما هو الطبق الصحي؟",
+        "url": "https://www.myplate.gov/eat-healthy/what-is-myplate"
+      },
+      {
+        "name": "FDA — فهم بطاقة الحقائق الغذائية",
+        "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+      },
+      {
+        "name": "FDA — السكر المضاف على البطاقة الغذائية",
+        "url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label"
+      },
+      {
+        "name": "USDA MyPlate — التخطيط والميزانية",
+        "url": "https://www.myplate.gov/web/eat-healthy/healthy-eating-budget"
+      }
     ],
-    "related": ["كيف-تكتبين-قائمة-تسوق-صحية-للأسبوع", "قراءة-البطاقة-الغذائية", "ترتيب-الأطعمة-في-الثلاجة-بأمان"],
-    "keywords": ["كيف تجعلين السلطة وجبة متكاملة", "مكونات السلطة المشبعة", "أفكار سلطة كوجبة رئيسية"],
+    "related": [
+      "كيف-تكتبين-قائمة-تسوق-صحية-للأسبوع",
+      "قراءة-البطاقة-الغذائية",
+      "ترتيب-الأطعمة-في-الثلاجة-بأمان"
+    ],
+    "keywords": [
+      "كيف تجعلين السلطة وجبة متكاملة",
+      "مكونات السلطة المشبعة",
+      "أفكار سلطة كوجبة رئيسية"
+    ],
     "publicationBatch": "daily-2027-01-01"
+  },
+  {
+    "key": "restaurant-meal",
+    "slug": "كيف-تختارين-وجبة-متوازنة-في-المطعم",
+    "title": "كيف تختارين وجبة متوازنة في المطعم؟ دليل قراءة القائمة بذكاء",
+    "summary": "دليل عملي لاختيار وجبة متوازنة في المطعم: اقرئي القائمة، اسألي عن المكونات، ووازني بين الخضار والبروتين والنشويات دون قواعد قاسية.",
+    "coverAlt": "رسم توضيحي لقراءة قائمة المطعم وبناء وجبة متوازنة",
+    "coverCaption": "رسم توضيحي أصلي؛ لا يمثل حصصاً أو توصية علاجية.",
+    "visualHeading": "اقرئي القائمة في أربع خطوات",
+    "steps": [
+      "راجعي المكونات",
+      "اسألي عن طريقة الطهي",
+      "وازني الإضافات"
+    ],
+    "secondVisual": {
+      "title": "أسئلة قبل الطلب",
+      "steps": [
+        "ما البروتين؟",
+        "ما الخضار؟",
+        "كيف تحفظين البقايا؟"
+      ],
+      "alt": "ثلاثة أسئلة قبل طلب وجبة في المطعم",
+      "caption": "أسئلة مختصرة تساعدك على اختيار عملي."
+    },
+    "icon": "check",
+    "cta": {
+      "href": "/احجز-موعد",
+      "label": "احجزي استشارة تغذية",
+      "note": "حضّري أسئلتك عن اختيارات المطاعم؛ المحتوى تثقيف عام وليس خطة علاجية فردية."
+    },
+    "sources": [
+      {
+        "name": "NHS — دليل Eatwell للتوازن الغذائي",
+        "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/"
+      },
+      {
+        "name": "USDA MyPlate — ما هو الطبق الصحي؟",
+        "url": "https://www.myplate.gov/eat-healthy/what-is-myplate"
+      },
+      {
+        "name": "FDA — السكر المضاف على البطاقة الغذائية",
+        "url": "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label"
+      },
+      {
+        "name": "FDA — فهم بطاقة الحقائق الغذائية",
+        "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"
+      }
+    ],
+    "related": [
+      "كيف-تجعلين-السلطة-وجبة-متكاملة",
+      "قراءة-البطاقة-الغذائية",
+      "كيف-تكتبين-قائمة-تسوق-صحية-للأسبوع"
+    ],
+    "keywords": [
+      "كيف تختارين وجبة متوازنة في المطعم",
+      "اختيار وجبة صحية في المطعم",
+      "قراءة قائمة الطعام"
+    ],
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "workflow": "daily",
+    "publicationBatch": "daily-2027-01-02",
+    "taxonomy": {
+      "category": "التغذية-اليومية",
+      "topic": "الوجبات-والوصفات"
+    }
   }
 ]

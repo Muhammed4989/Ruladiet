@@ -1981,10 +1981,29 @@
     "rights": "Original artwork created for Rula Diet editorial use.",
     "sourceMaster": "content/blog/complete-salad-meal-cover.svg",
     "cover": "images/blog/complete-salad-meal-1280.webp",
-    "responsive": [400, 800, 1280],
+    "responsive": [
+      400,
+      800,
+      1280
+    ],
     "visual": "images/blog/visual-complete-salad-meal.svg",
     "secondVisual": "images/blog/visual-complete-salad-meal-questions.svg",
     "prompt": "Warm cream, sage and peach editorial illustration of a complete salad with vegetables, legumes and grains; no logos or readable packaging text.",
     "note": "Original 16:9 household-planning illustration. Two original diagrams explain salad composition and practical questions."
+  },
+  {
+    "key": "restaurant-meal",
+    "generated": "2027-01-02",
+    "generator": "Original editorial SVG illustration",
+    "rights": "Original artwork created for Rula Diet editorial use.",
+    "sourceMaster": "content/blog/restaurant-meal-cover.svg",
+    "cover": "images/blog/restaurant-meal-cover.svg",
+    "responsive": [
+      "images/blog/restaurant-meal-cover.svg"
+    ],
+    "visual": "images/blog/visual-restaurant-meal.svg",
+    "secondVisual": "images/blog/visual-restaurant-meal-questions.svg",
+    "prompt": "Warm cream, sage and peach editorial illustration of a diner reading a menu and choosing a balanced meal; no logos or readable text.",
+    "note": "Original 16:9 editorial illustration and two practical diagrams."
   }
 ]
